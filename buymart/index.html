@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuyMart - Groceries Delivered</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body id="top">
+
+    <nav>
+        <a class="logo" href="#top">
+            <h1>Buy<span>Mart</span></h1>
+        </a>
+
+        <div class="location">
+            <h3>Delivery in 8 minutes</h3>
+            <p>Chandigarh-Patiala Highway <i class="fa-solid fa-angle-down"></i></p>
+        </div>
+
+        <form class="nav-search" action="#products">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" placeholder="Search for groceries" aria-label="Search for groceries">
+        </form>
+
+        <a class="login" href="#footer">Login</a>
+
+        <a class="cart" href="#cart-info">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>My Cart</span>
+        </a>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1600&q=85" alt="Fresh vegetables at a grocery market">
+            <div class="hero-text">
+                <p class="small-title">FRESH PICKS, EVERY DAY</p>
+                <h2>Your daily groceries,<br>right on time.</h2>
+                <p>Fresh food and everyday essentials delivered to your door.</p>
+                <a href="#products" class="shop-button">Shop now</a>
+            </div>
+        </section>
+
+        <section class="offers">
+            <a href="#products" class="offer offer-one">
+                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=700&q=80" alt="Fresh salad vegetables">
+                <div class="offer-text">
+                    <h3>Fresh and healthy</h3>
+                    <p>Pick your daily greens</p>
+                </div>
+            </a>
+            <a href="#products" class="offer offer-two">
+                <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484c3?auto=format&fit=crop&w=700&q=80" alt="Freshly baked bread">
+                <div class="offer-text">
+                    <h3>Bakery favourites</h3>
+                    <p>Fresh from the oven</p>
+                </div>
+            </a>
+            <a href="#products" class="offer offer-three">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80" alt="A bowl of fresh food">
+                <div class="offer-text">
+                    <h3>Good food, good mood</h3>
+                    <p>Stock up on the good stuff</p>
+                </div>
+            </a>
+        </section>
+
+        <section class="categories-section">
+            <div class="section-heading">
+                <h2>Shop by category</h2>
+                <p>A little bit of everything you need</p>
+            </div>
+
+            <div class="categories">
+                <a class="category" href="#vegetables">
+                    <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=300&q=80" alt="Vegetables">
+                    <span>Vegetables</span>
+                </a>
+                <a class="category" href="#fruits">
+                    <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=300&q=80" alt="Fresh fruits">
+                    <span>Fruits</span>
+                </a>
+                <a class="category" href="#dairy">
+                    <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=300&q=80" alt="Milk and dairy">
+                    <span>Dairy</span>
+                </a>
+                <a class="category" href="#bakery">
+                    <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484c3?auto=format&fit=crop&w=300&q=80" alt="Bakery products">
+                    <span>Bakery</span>
+                </a>
+                <a class="category" href="#pantry">
+                    <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=300&q=80" alt="Rice and pantry staples">
+                    <span>Rice and Dal</span>
+                </a>
+                <a class="category" href="#snacks">
+                    <img src="https://images.unsplash.com/photo-1621939514649-280e2aa8c2c9?auto=format&fit=crop&w=300&q=80" alt="Snacks">
+                    <span>Snacks</span>
+                </a>
+                <a class="category" href="#drinks">
+                    <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=300&q=80" alt="Fresh juice">
+                    <span>Drinks</span>
+                </a>
+                <a class="category" href="#eggs">
+                    <img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=300&q=80" alt="Eggs">
+                    <span>Eggs</span>
+                </a>
+                <a class="category" href="#household">
+                    <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=300&q=80" alt="Household essentials">
+                    <span>Household</span>
+                </a>
+                <a class="category" href="#products">
+                    <img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?auto=format&fit=crop&w=300&q=80" alt="Everyday grocery essentials">
+                    <span>More</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="items" id="products">
+            <div class="section-heading product-heading">
+                <div>
+                    <h2>Everyday essentials</h2>
+                    <p>Good things for your kitchen and home</p>
+                </div>
+                <a href="#top" class="see-all">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+
+            <div class="product-grid">
+                <article class="item" id="vegetables">
+                    <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?auto=format&fit=crop&w=500&q=80" alt="Fresh red tomatoes">
+                    <p class="tag">Fresh pick</p>
+                    <h3 class="name">Fresh Tomatoes</h3>
+                    <p class="quantity">500 g</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹40</del><span class="price">₹30</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-tomatoes">
+                            <label class="add-btn" for="add-tomatoes"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item" id="fruits">
+                    <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=500&q=80" alt="Fresh bananas">
+                    <p class="tag">Daily favourite</p>
+                    <h3 class="name">Robusta Bananas</h3>
+                    <p class="quantity">6 pieces</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹55</del><span class="price">₹45</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-bananas">
+                            <label class="add-btn" for="add-bananas"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item" id="dairy">
+                    <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=500&q=80" alt="Bottle of fresh milk">
+                    <p class="tag">Farm fresh</p>
+                    <h3 class="name">Fresh Milk</h3>
+                    <p class="quantity">1 litre</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹70</del><span class="price">₹60</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-milk">
+                            <label class="add-btn" for="add-milk"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item" id="bakery">
+                    <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484c3?auto=format&fit=crop&w=500&q=80" alt="Fresh loaf of bread">
+                    <p class="tag">Baked today</p>
+                    <h3 class="name">Whole Wheat Bread</h3>
+                    <p class="quantity">400 g</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹50</del><span class="price">₹40</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-bread">
+                            <label class="add-btn" for="add-bread"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item" id="pantry">
+                    <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80" alt="Bowl of uncooked rice">
+                    <p class="tag">Kitchen staple</p>
+                    <h3 class="name">Everyday Rice</h3>
+                    <p class="quantity">1 kg</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹90</del><span class="price">₹75</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-rice">
+                            <label class="add-btn" for="add-rice"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item" id="snacks">
+                    <img src="https://images.unsplash.com/photo-1621939514649-280e2aa8c2c9?auto=format&fit=crop&w=500&q=80" alt="A bowl of crunchy snacks">
+                    <p class="tag">Snack time</p>
+                    <h3 class="name">Potato Chips</h3>
+                    <p class="quantity">Pack of 1</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹25</del><span class="price">₹20</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-chips">
+                            <label class="add-btn" for="add-chips"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item" id="drinks">
+                    <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=500&q=80" alt="Glass of orange juice">
+                    <p class="tag">Cool and refreshing</p>
+                    <h3 class="name">Orange Juice</h3>
+                    <p class="quantity">1 litre</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹110</del><span class="price">₹90</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-juice">
+                            <label class="add-btn" for="add-juice"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item" id="eggs">
+                    <img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=500&q=80" alt="Fresh eggs in a carton">
+                    <p class="tag">Protein pick</p>
+                    <h3 class="name">Farm Fresh Eggs</h3>
+                    <p class="quantity">6 pieces</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹60</del><span class="price">₹48</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-eggs">
+                            <label class="add-btn" for="add-eggs"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item" id="household">
+                    <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=500&q=80" alt="Home cleaning supplies">
+                    <p class="tag">Home essential</p>
+                    <h3 class="name">Cleaning Essentials</h3>
+                    <p class="quantity">1 pack</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹129</del><span class="price">₹99</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-cleaning">
+                            <label class="add-btn" for="add-cleaning"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="item" id="onions">
+                    <img src="https://images.unsplash.com/photo-1508747703725-719777637510?auto=format&fit=crop&w=500&q=80" alt="Fresh red onions">
+                    <p class="tag">Kitchen essential</p>
+                    <h3 class="name">Fresh Red Onions</h3>
+                    <p class="quantity">1 kg</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹40</del><span class="price">₹32</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-onions">
+                            <label class="add-btn" for="add-onions"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item" id="cooking-oil">
+                    <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80" alt="Bottle of cooking oil">
+                    <p class="tag">Everyday cooking</p>
+                    <h3 class="name">Cooking Oil</h3>
+                    <p class="quantity">1 litre</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹180</del><span class="price">₹155</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-oil">
+                            <label class="add-btn" for="add-oil"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item" id="lentils">
+                    <img src="https://images.unsplash.com/photo-1515543904379-3d757afe72e4?auto=format&fit=crop&w=500&q=80" alt="Bowl of lentils">
+                    <p class="tag">Protein rich</p>
+                    <h3 class="name">Toor Dal</h3>
+                    <p class="quantity">1 kg</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹150</del><span class="price">₹129</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-dal">
+                            <label class="add-btn" for="add-dal"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item" id="apples">
+                    <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=500&q=80" alt="Fresh red apples">
+                    <p class="tag">Seasonal fruit</p>
+                    <h3 class="name">Kashmiri Apples</h3>
+                    <p class="quantity">4 pieces</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹160</del><span class="price">₹135</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-apples">
+                            <label class="add-btn" for="add-apples"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item" id="curd">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=500&q=80" alt="Fresh yoghurt in a bowl">
+                    <p class="tag">Fresh dairy</p>
+                    <h3 class="name">Fresh Curd</h3>
+                    <p class="quantity">400 g</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹45</del><span class="price">₹35</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-curd">
+                            <label class="add-btn" for="add-curd"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item" id="oats">
+                    <img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=500&q=80" alt="Bowl of oats for breakfast">
+                    <p class="tag">Breakfast pick</p>
+                    <h3 class="name">Rolled Oats</h3>
+                    <p class="quantity">500 g</p>
+                    <div class="item-bottom">
+                        <div class="price-details"><del class="old-price">₹120</del><span class="price">₹99</span></div>
+                        <div class="add-area">
+                            <input type="checkbox" class="cart-toggle" id="add-oats">
+                            <label class="add-btn" for="add-oats"><span class="add-text">ADD +</span><span class="added-text">ADDED ✓</span></label>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="cart-note" id="cart-info">
+            <i class="fa-solid fa-basket-shopping"></i>
+            <div>
+                <h2>Your shopping basket</h2>
+                <p>Use the ADD buttons on the product cards to mark your picks. This is a front-end demo, so the basket does not calculate or save orders.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="footer-column">
+            <h2>Useful Links</h2>
+            <div class="footer-links">
+                <a href="#top">About Us</a>
+                <a href="#top">Contact</a>
+                <a href="#top">Blog</a>
+                <a href="#top">Careers</a>
+                <a href="#top">Privacy Policy</a>
+                <a href="#top">Terms and Conditions</a>
+                <a href="#top">FAQs</a>
+                <a href="#top">Help Center</a>
+            </div>
+        </div>
+
+        <div class="footer-column footer-category-column">
+            <h2>Popular Categories</h2>
+            <div class="footer-links">
+                <a href="#vegetables">Vegetables and Fruits</a>
+                <a href="#dairy">Dairy and Breakfast</a>
+                <a href="#bakery">Bakery and Biscuits</a>
+                <a href="#pantry">Atta, Rice and Dal</a>
+                <a href="#snacks">Chips and Snacks</a>
+                <a href="#drinks">Drinks and Juices</a>
+                <a href="#eggs">Eggs</a>
+                <a href="#household">Home Essentials</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="footer-end">
+        <p>© BuyMart Online Shopping, 2026</p>
+        <a class="app-link" href="#top">Back to top</a>
+        <div class="social">
+            <a href="#footer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#footer" aria-label="X"><i class="fa-brands fa-square-x-twitter"></i></a>
+            <a href="#footer" aria-label="Instagram"><i class="fa-brands fa-square-instagram"></i></a>
+            <a href="#footer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <p>BuyMart is your one-stop destination for everyday essentials, fresh groceries, snacks, beverages and more. Shop your favourites and enjoy a simpler way to stock your kitchen.</p>
+    </div>
+
+</body>
+</html>
